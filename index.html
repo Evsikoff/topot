@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Игра "ТОПОТ"</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Игра "ТОПОТ"</h1>
+        <div class="controls">
+            <button id="cancel-btn">Отменить текущее соединение</button>
+            <button id="reset-btn">Обнулить все соединения</button>
+        </div>
+        <div class="score-container">
+            Найдено слов: <span id="score">0</span>
+        </div>
+        <div id="game-board">
+            <svg id="lines-container"></svg>
+            <div id="nodes-container"></div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
